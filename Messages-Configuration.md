@@ -1,4 +1,3 @@
-#### Messages
 This configuration file lets you configure the warning messages sent to the player when they fail certain checks. \
 This is also where you set your locale name. \
 This configuration file supports the following placeholders
