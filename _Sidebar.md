@@ -1,3 +1,4 @@
+### [About SafeChat](https://github.com/Jochyoua/SafeChatX/wiki)
 Using SafeChat
 
 * [Installation](https://github.com/Jochyoua/SafeChatX/wiki/Installation-and-updating#initial-installation)
