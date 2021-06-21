@@ -5,7 +5,7 @@ This configuration file supports the following placeholders
 | --- | --- |
 | `{PREFIX}` | `&8[&6SafeChat&8]` *The prefix set in [messages.properties](https://github.com/Jochyoua/SafeChatX/blob/master/safechat/src/main/resources/messages.properties)* |
 | `{PLAYER}` | `Notch` *The user's player name*|
-| `{TIME}` | `mariadb` *Time until the player can message again, only for chat-flood-warning* |
+| `{TIME}` | `5s` *Time until the player can message again, only for chat-flood-warning* |
 
 #### messages.yml ([example configuration](https://github.com/Jochyoua/SafeChatX/blob/master/safechat/src/main/resources/messages.toml))
 | Path | Accepted values |
