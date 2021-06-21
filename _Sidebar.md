@@ -7,3 +7,7 @@ Using SafeChat
 Modifying SafeChat
 
 * Coming Soon
+
+SafeChat API
+
+* Coming Soon
