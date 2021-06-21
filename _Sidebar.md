@@ -6,7 +6,7 @@ Using SafeChat
 
 Modifying SafeChat
 
-* Coming Soon
+* [Storage configuration](https://github.com/Jochyoua/SafeChatX/wiki/Database-Configuration)
 
 SafeChat API
 
