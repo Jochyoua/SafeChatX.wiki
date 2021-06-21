@@ -1,6 +1,6 @@
 #### Supported storage types
-SafeChat supports many different Database softwares for storage. \
-The supported database softwares are the following:
+SafeChat supports many different types of SQL for data storage. \
+The supported SQL flavors are the following:
 | Name | Config value|
 | --- | --- |
 | H2 | `h2` |
