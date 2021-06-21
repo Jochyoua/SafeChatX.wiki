@@ -17,7 +17,7 @@ With this properties file, it is possible to add multiple lines to a message. \
 In order to add multiple lines you need to append `\n \` to the end of the line, here is an example:
 ```properties
 version_command=&7This server is running SafeChat version &e{version}&7 on &e{server_version} \n \
-  &cYour version is outdated! Download the latest version here: https://github.com/Jochyoua/SafeChatX/releases/latest
+  &cYour version is outdated! Download the latest version here: https://github.com/Jochyoua/SafeChatX/releases
 ````
   
 
