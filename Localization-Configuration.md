@@ -10,7 +10,6 @@ modify the messages however you would like, any contributions are appreciated.
 To edit your locale messages, all you need to do is get the latest version of [messages.properties](https://github.com/Jochyoua/SafeChatX/blob/master/safechat/src/main/resources/messages.properties). \
 After you download your locale, drop it into the SafeChat directory and modify the messages there. \
 Reload the plugin with /safechat reload and it will detect any changes and import them. \
-You need to replace all `\\n` with `\n`, they are like this to prevent compatibility issues.
 
 #### Using multiple lines in a message
 With this properties file, it is possible to add multiple lines to a message. \
