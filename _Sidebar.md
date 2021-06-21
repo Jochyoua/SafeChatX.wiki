@@ -8,6 +8,7 @@ Modifying SafeChat
 
 * [Storage configuration](https://github.com/Jochyoua/SafeChatX/wiki/Storage-Configuration)
 * [Messages configuration](https://github.com/Jochyoua/SafeChatX/wiki/Messages-Configuration)
+* [Localization configuration](https://github.com/Jochyoua/SafeChatX/wiki/Localization-Configuration)
 
 SafeChat API
 
