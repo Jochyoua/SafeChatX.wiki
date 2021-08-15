@@ -1,6 +1,7 @@
 In the future, SafeChat will support multiple languages. \
 At the moment by default it will only support english but you can
-modify the messages however you would like, any contributions are appreciated.
+modify the messages however you would like, \
+any contributions are appreciated.
 #### Available locales
 | Language name | Locale value|
 | --- | --- |
