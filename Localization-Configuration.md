@@ -1,5 +1,5 @@
 In the future, SafeChat will support multiple languages. \
-At the moment by default it will only support english but you can \
+At the moment by default it will only support english but you can
 modify the messages however you would like, any contributions are appreciated.
 #### Available locales
 | Language name | Locale value|
@@ -9,7 +9,7 @@ modify the messages however you would like, any contributions are appreciated.
 #### Editing messages
 To edit your locale messages, all you need to do is get the latest version of [messages.properties](https://github.com/Jochyoua/SafeChatX/blob/master/safechat/src/main/resources/messages.properties). \
 After you download your locale, drop it into the SafeChat directory and modify the messages there. \
-Reload the plugin with /safechat reload and it will detect any changes and import them. \
+Reload the plugin with /safechat reload and it will detect any changes and import them.
 
 #### Using multiple lines in a message
 With this properties file, it is possible to add multiple lines to a message. \
